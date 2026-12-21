@@ -5,4 +5,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: jobname
+        run: |
+          echo "hello world"
+          echo "hello"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: jobname1
+        run: |
+          echo "hello world"
+          echo "jhfjHF"
+        
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: jobname2
         run: echo "hello world"
