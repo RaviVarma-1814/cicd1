@@ -5,7 +5,7 @@ on:
     - main
 jobs:
   hello:
-   runs-on: ubuntu_latest
+   runs-on: ubuntu-latest
    steps:
     - name: ravi
       run: echo "hello world"
